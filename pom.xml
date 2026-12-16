@@ -47,9 +47,9 @@
         <project.build.sourceEncoding>UTF8</project.build.sourceEncoding>
         <jetty.version>8.1.16.v20140903</jetty.version>
         <slf4j.version>1.7.10</slf4j.version>
-        <tomcat.version>7.0.56</tomcat.version>
-        <jackson.version>2.5.2</jackson.version>
-        <netty.version>4.0.26.Final</netty.version>
+        <tomcat.version>9.0.121</tomcat.version>
+        <jackson.version>2.18.11</jackson.version>
+        <netty.version>4.1.136.Final</netty.version>
         <skipTests>false</skipTests>
         <nonReleaseBuild>true</nonReleaseBuild>
         <release.arguments />
@@ -277,7 +277,7 @@
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-lang3</artifactId>
-                <version>3.3.2</version>
+                <version>3.18.0</version>
             </dependency>
             <dependency>
                 <groupId>commons-collections</groupId>
@@ -287,7 +287,7 @@
             <dependency>
                 <groupId>commons-io</groupId>
                 <artifactId>commons-io</artifactId>
-                <version>2.4</version>
+                <version>2.14.0</version>
             </dependency>
             <dependency>
                 <groupId>com.google.guava</groupId>
@@ -304,7 +304,7 @@
             <dependency>
                 <groupId>ch.qos.logback</groupId>
                 <artifactId>logback-classic</artifactId>
-                <version>1.1.2</version>
+                <version>1.2.13</version>
                 <scope>runtime</scope>
                 <optional>true</optional> <!-- do not impose on project importing mock-server -->
             </dependency>
